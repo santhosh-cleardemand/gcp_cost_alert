@@ -1,0 +1,15 @@
+# Copy this file to terraform.tfvars and fill in your values
+
+project_id        = "your-gcp-project-id"
+region            = "us-central1"
+billing_table     = "your-billing-project.billing_export.gcp_billing_export_v1_XXXXXX_XXXXXX_XXXXXX"
+slack_webhook_url = "https://hooks.slack.com/services/TXXXXX/BXXXXX/XXXXXXXXX"
+
+# Optional - customize these as needed
+function_name         = "gcp-cost-alerter"
+scheduler_name        = "daily-cost-report"
+schedule              = "0 8 * * *"  # 8 AM daily
+timezone              = "America/New_York"
+anomaly_threshold_pct = "50"
+anomaly_min_cost      = "10"
+trend_days            = "7"
